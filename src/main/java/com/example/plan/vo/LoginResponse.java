@@ -1,5 +1,5 @@
 package com.example.plan.vo;
-
+/** @author PLanxuli */
 public class LoginResponse {
     private String token;
     private Long userId;

@@ -1,5 +1,5 @@
 package com.example.plan.utils;
-
+/** @author PLanxuli */
 public class AuthUser {
     private Long userId;
     private String username;

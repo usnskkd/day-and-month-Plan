@@ -1,5 +1,5 @@
 package com.example.plan.dto;
-
+/** @author PLanxuli */
 import javax.validation.constraints.NotBlank;
 
 public class LoginRequest {

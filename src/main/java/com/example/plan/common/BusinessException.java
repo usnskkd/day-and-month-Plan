@@ -1,5 +1,5 @@
 package com.example.plan.common;
-
+/** @author PLanxuli */
 public class BusinessException extends RuntimeException {
     private final int code;
 
